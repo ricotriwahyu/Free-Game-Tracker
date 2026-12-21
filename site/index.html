@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Free Game Tracker — Active game giveaways</title>
+  <meta name="description" content="Browse full-game giveaways by platform, see end dates and bookmark games you want to claim.">
+  <link rel="icon" href="icon.svg"><link rel="stylesheet" href="style.css">
+  <link rel="alternate" type="application/rss+xml" href="feed.xml" title="Game giveaways">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header><nav><a class="logo" href="./"><img src="icon.svg" alt="" width="35">Free Game Tracker</a><button id="saved" aria-pressed="false">Saved <span>0</span></button><a href="feed.xml">RSS</a><a href="https://github.com/ricotriwahyu/Free-Game-Tracker" aria-label="GitHub repository"><img class="github" src="assets/github.svg" width="22" alt=""></a></nav></header>
+  <main>
+    <div class="heading"><div><div class="kicker">GIVEAWAY RADAR</div><h1>Free to claim<span>.</span></h1></div>
+      <div class="info"><div id="updated"></div><div>Data by <a href="https://www.gamerpower.com/">GamerPower ↗</a></div></div>
+    </div>
+    <div class="tools"><input type="search" placeholder="Search games or stores…" aria-label="Search games"><select id="platform" aria-label="Platform"><option value="">All platforms</option></select><select id="order" aria-label="Order"><option>Ending soon</option><option>Newest</option><option>Highest value</option><option>Title A–Z</option></select></div>
+    <div class="tabs"><button data-mode="all" aria-pressed="true">All games</button><button data-mode="soon" aria-pressed="false">Ends today</button><button data-mode="new" aria-pressed="false">New this week</button><output aria-live="polite"></output></div>
+    <section id="grid" aria-label="Offers">Loading offers…</section>
+    <section id="empty" hidden><h2>No matching offers</h2><button id="reset">Reset filters</button></section>
+    <footer>Dates are supplied by GamerPower. Confirm store terms and availability before claiming. <a href="games.json">JSON feed ↗</a></footer>
+  </main>
+</body></html>
