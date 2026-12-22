@@ -1,19 +1,7 @@
 {
-  "updated": "2026-12-22 14:33 UTC",
+  "updated": "2026-12-22 23:30 UTC",
   "source": "https://www.gamerpower.com/",
   "games": [
-    {
-      "title": "Demonic Mahjong (Epic Games)",
-      "url": "https://www.gamerpower.com/demonic-mahjong-epic-games-giveaway",
-      "image": "https://www.gamerpower.com/offers/1b/6b294df24ad5d.jpg",
-      "end": "2026-12-22",
-      "platforms": [
-        "PC",
-        "Epic Games Store"
-      ],
-      "worth": "$16.99",
-      "published": "2026-12-21"
-    },
     {
       "title": "TTPK (Stove)",
       "url": "https://www.gamerpower.com/ttpk-stove-giveaway",
@@ -24,6 +12,18 @@
       ],
       "worth": "$2.99",
       "published": "2026-12-09"
+    },
+    {
+      "title": "Dungeon Clawler (Epic Games)",
+      "url": "https://www.gamerpower.com/dungeon-clawler-epic-games-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6b2a9f4876bde.jpg",
+      "end": "2026-12-23",
+      "platforms": [
+        "PC",
+        "Epic Games Store"
+      ],
+      "worth": "$14.99",
+      "published": "2026-12-22"
     },
     {
       "title": "The Dark Meadow (Mobile)",
@@ -110,19 +110,6 @@
       ],
       "worth": "$4.99",
       "published": "2026-12-09"
-    },
-    {
-      "title": "Bebok Invasion (Xbox)",
-      "url": "https://www.gamerpower.com/bebok-invasion-xbox-giveaway",
-      "image": "https://www.gamerpower.com/offers/1b/6b27162120ac1.jpg",
-      "end": null,
-      "platforms": [
-        "PC",
-        "Xbox Series X|S",
-        "Xbox One"
-      ],
-      "worth": "$4.49",
-      "published": "2026-12-19"
     },
     {
       "title": "Mysterious House (IndieGala)",

@@ -2,7 +2,7 @@
 
 [Browse offers](https://ricotriwahyu.github.io/Free-Game-Tracker/) · [RSS](https://ricotriwahyu.github.io/Free-Game-Tracker/feed.xml) · [JSON](https://ricotriwahyu.github.io/Free-Game-Tracker/games.json) · Data by [GamerPower](https://www.gamerpower.com/)
 
-**21 full-game giveaways** · Last updated 2026-12-22 14:33 UTC
+**20 full-game giveaways** · Last updated 2026-12-22 23:30 UTC
 
 ![Free Game Tracker preview](preview.png)
 
@@ -10,8 +10,8 @@ Offers are refreshed every six hours on GitHub Actions. Dates come from GamerPow
 
 | Game | Platforms | Listed value | Ends |
 | --- | --- | --- | --- |
-| [Demonic Mahjong (Epic Games)](https://www.gamerpower.com/demonic-mahjong-epic-games-giveaway) | PC, Epic Games Store | $16.99 | 2026-12-22 |
 | [TTPK (Stove)](https://www.gamerpower.com/ttpk-stove-giveaway) | PC | $2.99 | 2026-12-22 |
+| [Dungeon Clawler (Epic Games)](https://www.gamerpower.com/dungeon-clawler-epic-games-giveaway) | PC, Epic Games Store | $14.99 | 2026-12-23 |
 | [The Dark Meadow (Mobile)](https://www.gamerpower.com/the-dark-meadow-mobile-giveaway) | Epic Games Store, Android, iOS | $5.99 | 2026-12-24 |
 | [Bunnyhop (Epic Games)](https://www.gamerpower.com/bunnyhop-epic-games-giveaway) | PC, Epic Games Store | $4.99 | 2026-12-31 |
 | [Rulebound (itch.io)](https://www.gamerpower.com/rulebound-itch-io-giveaway) | PC, Itch.io | $6.99 | 2026-12-31 |
@@ -19,7 +19,6 @@ Offers are refreshed every six hours on GitHub Actions. Dates come from GamerPow
 | [Will Glow the Wisp (itchio)](https://www.gamerpower.com/will-glow-the-wisp-itchio) | PC, Itch.io, DRM-Free | $2.99 | 2027-01-05 |
 | [PInlody Midnight Gold (Epic Games)](https://www.gamerpower.com/pinlody-midnight-gold-epic-games-giveaway) | PC, Epic Games Store | $4.99 | 2027-01-09 |
 | [Wondering Heart (Epic Games)](https://www.gamerpower.com/wondering-heart-epic-games-giveaway) | PC, Epic Games Store | $4.99 | 2027-01-09 |
-| [Bebok Invasion (Xbox)](https://www.gamerpower.com/bebok-invasion-xbox-giveaway) | PC, Xbox Series X&#124;S, Xbox One | $4.49 | Unknown |
 | [Mysterious House (IndieGala)](https://www.gamerpower.com/mysterious-house-pc-giveaway) | PC, DRM-Free | $0.99 | Unknown |
 | [My Darkest Witch (IndieGala)](https://www.gamerpower.com/my-darkest-witch-pc-giveaway) | PC, DRM-Free | $4.99 | Unknown |
 | [ANCIENT EVIL (IndieGala)](https://www.gamerpower.com/ancient-evil-pc-giveaway) | PC, DRM-Free | $4.99 | Unknown |
