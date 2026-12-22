@@ -1,30 +1,18 @@
 {
-  "updated": "2026-12-21 13:28 UTC",
+  "updated": "2026-12-22 00:58 UTC",
   "source": "https://www.gamerpower.com/",
   "games": [
     {
-      "title": "Graveyard Keeper (Epic Games)",
-      "url": "https://www.gamerpower.com/graveyard-keeper-epic-games-giveaway",
-      "image": "https://www.gamerpower.com/offers/1b/6b27fc3faeadd.jpg",
-      "end": "2026-12-21",
+      "title": "Demonic Mahjong (Epic Games)",
+      "url": "https://www.gamerpower.com/demonic-mahjong-epic-games-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6b294df24ad5d.jpg",
+      "end": "2026-12-22",
       "platforms": [
         "PC",
         "Epic Games Store"
       ],
-      "worth": "$19.99",
-      "published": "2026-12-20"
-    },
-    {
-      "title": "Circle Empires (GOG)",
-      "url": "https://www.gamerpower.com/circle-empires-gog-giveaway",
-      "image": "https://www.gamerpower.com/offers/1b/6b253db08cc1f.jpg",
-      "end": "2026-12-21",
-      "platforms": [
-        "PC",
-        "GOG"
-      ],
-      "worth": "$8.99",
-      "published": "2026-12-18"
+      "worth": "$16.99",
+      "published": "2026-12-21"
     },
     {
       "title": "TTPK (Stove)",

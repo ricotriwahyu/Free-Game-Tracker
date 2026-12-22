@@ -2,7 +2,7 @@
 
 [Browse offers](https://ricotriwahyu.github.io/Free-Game-Tracker/) · [RSS](https://ricotriwahyu.github.io/Free-Game-Tracker/feed.xml) · [JSON](https://ricotriwahyu.github.io/Free-Game-Tracker/games.json) · Data by [GamerPower](https://www.gamerpower.com/)
 
-**22 full-game giveaways** · Last updated 2026-12-21 13:28 UTC
+**21 full-game giveaways** · Last updated 2026-12-22 00:58 UTC
 
 ![Free Game Tracker preview](preview.png)
 
@@ -10,8 +10,7 @@ Offers are refreshed every six hours on GitHub Actions. Dates come from GamerPow
 
 | Game | Platforms | Listed value | Ends |
 | --- | --- | --- | --- |
-| [Graveyard Keeper (Epic Games)](https://www.gamerpower.com/graveyard-keeper-epic-games-giveaway) | PC, Epic Games Store | $19.99 | 2026-12-21 |
-| [Circle Empires (GOG)](https://www.gamerpower.com/circle-empires-gog-giveaway) | PC, GOG | $8.99 | 2026-12-21 |
+| [Demonic Mahjong (Epic Games)](https://www.gamerpower.com/demonic-mahjong-epic-games-giveaway) | PC, Epic Games Store | $16.99 | 2026-12-22 |
 | [TTPK (Stove)](https://www.gamerpower.com/ttpk-stove-giveaway) | PC | $2.99 | 2026-12-22 |
 | [The Dark Meadow (Mobile)](https://www.gamerpower.com/the-dark-meadow-mobile-giveaway) | Epic Games Store, Android, iOS | $5.99 | 2026-12-24 |
 | [Bunnyhop (Epic Games)](https://www.gamerpower.com/bunnyhop-epic-games-giveaway) | PC, Epic Games Store | $4.99 | 2026-12-31 |
