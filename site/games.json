@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23 06:29 UTC",
+  "updated": "2026-12-23 12:19 UTC",
   "source": "https://www.gamerpower.com/",
   "games": [
     {
@@ -12,7 +12,8 @@
         "Epic Games Store"
       ],
       "worth": "$14.99",
-      "published": "2026-12-22"
+      "published": "2026-12-22",
+      "storeUrl": "https://store.epicgames.com/p/dungeon-clawler-e9f16f"
     },
     {
       "title": "The Dark Meadow (Mobile)",
@@ -25,7 +26,8 @@
         "iOS"
       ],
       "worth": "$5.99",
-      "published": "2026-12-17"
+      "published": "2026-12-17",
+      "storeUrl": "https://store.epicgames.com/mobile?lang=en-US"
     },
     {
       "title": "Bunnyhop (Epic Games)",
@@ -37,7 +39,8 @@
         "Epic Games Store"
       ],
       "worth": "$4.99",
-      "published": "2026-12-14"
+      "published": "2026-12-14",
+      "storeUrl": "https://store.epicgames.com/p/bunnyhop-a179fb"
     },
     {
       "title": "Rulebound (itch.io)",
@@ -49,7 +52,8 @@
         "Itch.io"
       ],
       "worth": "$6.99",
-      "published": "2026-11-27"
+      "published": "2026-11-27",
+      "storeUrl": "https://garagemonke.itch.io/rulebound"
     },
     {
       "title": "Courier of the Dead (Epic Games)",
@@ -61,7 +65,8 @@
         "Epic Games Store"
       ],
       "worth": "$6.99",
-      "published": "2026-12-15"
+      "published": "2026-12-15",
+      "storeUrl": "https://store.epicgames.com/p/courier-of-the-dead-a4dcd9"
     },
     {
       "title": "Will Glow the Wisp (itchio)",
@@ -74,7 +79,8 @@
         "DRM-Free"
       ],
       "worth": "$2.99",
-      "published": "2026-12-11"
+      "published": "2026-12-11",
+      "storeUrl": "https://parttimeindie.itch.io/will-glow-the-wisp"
     },
     {
       "title": "PInlody Midnight Gold (Epic Games)",
@@ -86,7 +92,8 @@
         "Epic Games Store"
       ],
       "worth": "$4.99",
-      "published": "2026-12-09"
+      "published": "2026-12-09",
+      "storeUrl": "https://store.epicgames.com/p/pinlody-midnight-gold-0befd9"
     },
     {
       "title": "Wondering Heart (Epic Games)",
@@ -98,7 +105,8 @@
         "Epic Games Store"
       ],
       "worth": "$4.99",
-      "published": "2026-12-09"
+      "published": "2026-12-09",
+      "storeUrl": "https://store.epicgames.com/p/wondering-heart-411758"
     },
     {
       "title": "Mysterious House (IndieGala)",
@@ -110,7 +118,8 @@
         "DRM-Free"
       ],
       "worth": "$0.99",
-      "published": "2026-11-27"
+      "published": "2026-11-27",
+      "storeUrl": "https://freebies.indiegala.com/mysterious-house"
     },
     {
       "title": "My Darkest Witch (IndieGala)",
@@ -122,7 +131,8 @@
         "DRM-Free"
       ],
       "worth": "$4.99",
-      "published": "2026-10-30"
+      "published": "2026-10-30",
+      "storeUrl": "https://freebies.indiegala.com/my-darkest-witch"
     },
     {
       "title": "ANCIENT EVIL (IndieGala)",
@@ -134,7 +144,8 @@
         "DRM-Free"
       ],
       "worth": "$4.99",
-      "published": "2026-10-26"
+      "published": "2026-10-26",
+      "storeUrl": "https://freebies.indiegala.com/ancient-evil"
     },
     {
       "title": "Last Room (IndieGala)",
@@ -146,7 +157,8 @@
         "DRM-Free"
       ],
       "worth": "$29.99",
-      "published": "2026-10-19"
+      "published": "2026-10-19",
+      "storeUrl": "https://freebies.indiegala.com/last-room"
     },
     {
       "title": "Best Plumber (IndieGala)",
@@ -158,7 +170,8 @@
         "DRM-Free"
       ],
       "worth": "$29.99",
-      "published": "2026-09-25"
+      "published": "2026-09-25",
+      "storeUrl": "https://freebies.indiegala.com/best-plumber"
     },
     {
       "title": "Battle Ram (IndieGala)",
@@ -170,7 +183,8 @@
         "DRM-Free"
       ],
       "worth": "$29.99",
-      "published": "2026-09-02"
+      "published": "2026-09-02",
+      "storeUrl": "https://freebies.indiegala.com/battle-ram?ref=gamerpower&tap_s=1069275-d1b8f4"
     },
     {
       "title": "Leaper (IndieGala)",
@@ -182,7 +196,8 @@
         "DRM-Free"
       ],
       "worth": "$4.99",
-      "published": "2026-08-26"
+      "published": "2026-08-26",
+      "storeUrl": "https://freebies.indiegala.com/leaper"
     },
     {
       "title": "Dwarven Realms (Steam)",
@@ -194,7 +209,8 @@
         "Steam"
       ],
       "worth": "$9.99",
-      "published": "2026-07-16"
+      "published": "2026-07-16",
+      "storeUrl": "https://na.alienwarearena.com/ucf/show/2175676/boards/contest-and-giveaways-global/Giveaway/dwarven-realms-steam-game-key-giveaway"
     },
     {
       "title": "GigaBash (Stove)",
@@ -205,7 +221,8 @@
         "PC"
       ],
       "worth": "$24.99",
-      "published": "2026-01-01"
+      "published": "2026-01-01",
+      "storeUrl": "https://store.onstove.com/en/games/3515"
     },
     {
       "title": "Sharknado VR (Rift)",
@@ -216,7 +233,8 @@
         "VR"
       ],
       "worth": "$1.99",
-      "published": "2025-08-12"
+      "published": "2025-08-12",
+      "storeUrl": "https://www.meta.com/en-gb/experiences/pcvr/sharknado-vr/2065958466801059/"
     },
     {
       "title": "Dual Chroma: Academy Carols (itch.io)",
@@ -229,7 +247,8 @@
         "DRM-Free"
       ],
       "worth": "$2.00",
-      "published": "2023-01-17"
+      "published": "2023-01-17",
+      "storeUrl": "https://galengames.itch.io/academy-carols"
     }
   ]
 }

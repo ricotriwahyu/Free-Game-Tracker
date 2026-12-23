@@ -28,7 +28,7 @@ function renderGame(g) {
   };
   const soon = g.end === today();
   cover.append(el('span',soon ? 'Ends today' : g.end ? `Ends ${g.end}` : 'End date unknown', soon ? 'expiry today' : 'expiry'), save);
-  const action = el('a','View offer ↗'); action.href = g.url; action.target = '_blank'; action.rel = 'noopener noreferrer';
+  const action = el('a','View offer ↗'); action.href = g.storeUrl || g.url; action.target = '_blank'; action.rel = 'noopener noreferrer';
   action.setAttribute('aria-label', 'View offer for ' + g.title);
   const bottom = el('div','','bottom');
   bottom.append(el('strong','Free'));

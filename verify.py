@@ -15,7 +15,10 @@ class QuietHandler(SimpleHTTPRequestHandler):
 
 
 games = json.loads(Path('site/games.json').read_text(encoding='utf-8'))['games']
-assert len(ElementTree.parse('site/feed.xml').findall('channel/item')) == len(games)
+items = ElementTree.parse('site/feed.xml').findall('channel/item')
+destinations = [g.get('storeUrl') or g['url'] for g in games]
+assert [item.findtext('link') for item in items] == destinations
+assert [item.findtext('guid') for item in items] == [g['url'] for g in games]
 with ThreadingHTTPServer(('127.0.0.1', 0), partial(QuietHandler, directory='site')) as server, sync_playwright() as p:
     Thread(target=server.serve_forever, daemon=True).start()
     browser = p.chromium.launch(channel='chrome')
@@ -24,13 +27,14 @@ with ThreadingHTTPServer(('127.0.0.1', 0), partial(QuietHandler, directory='site
     page.on('pageerror', lambda e: errors.append(str(e)))
     page.goto(f'http://127.0.0.1:{server.server_port}/', wait_until='networkidle')
     assert page.locator('article').count() == len(games), errors
+    assert page.locator('article a').evaluate_all('(links) => links.map(a => a.getAttribute("href"))') == destinations
     page.screenshot(path='preview.png')
     if games:
         page.locator('.cover button').first.click()
         page.reload(wait_until='networkidle')
         page.locator('#saved').click()
         assert page.locator('article').count() == 1
-        assert page.locator('article a').first.get_attribute('href') == games[0]['url']
+        assert page.locator('article a').first.get_attribute('href') == destinations[0]
         page.locator('input').fill('zzznothing')
         page.locator('#reset').click()
         platform = games[0]['platforms'][0]
