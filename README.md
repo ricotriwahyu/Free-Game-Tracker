@@ -2,7 +2,7 @@
 
 [Browse offers](https://ricotriwahyu.github.io/Free-Game-Tracker/) · [RSS](https://ricotriwahyu.github.io/Free-Game-Tracker/feed.xml) · [JSON](https://ricotriwahyu.github.io/Free-Game-Tracker/games.json) · Data by [GamerPower](https://www.gamerpower.com/)
 
-**19 full-game giveaways** · Last updated 2026-12-23 14:17 UTC
+**19 full-game giveaways** · Last updated 2026-12-23 23:28 UTC
 
 ![Free Game Tracker preview](preview.png)
 
@@ -10,7 +10,7 @@ Offers are refreshed every six hours on GitHub Actions. Dates come from GamerPow
 
 | Game | Platforms | Listed value | Ends |
 | --- | --- | --- | --- |
-| [Dungeon Clawler (Epic Games)](https://store.epicgames.com/p/dungeon-clawler-e9f16f) | PC, Epic Games Store | $14.99 | 2026-12-23 |
+| [Fortune Seller (Epic Games)](https://store.epicgames.com/p/fortune-seller-218103) | PC, Epic Games Store | $6.99 | 2026-12-24 |
 | [The Dark Meadow (Mobile)](https://store.epicgames.com/mobile?lang=en-US) | Epic Games Store, Android, iOS | $5.99 | 2026-12-24 |
 | [Bunnyhop (Epic Games)](https://store.epicgames.com/p/bunnyhop-a179fb) | PC, Epic Games Store | $4.99 | 2026-12-31 |
 | [Rulebound (itch.io)](https://garagemonke.itch.io/rulebound) | PC, Itch.io | $6.99 | 2026-12-31 |
