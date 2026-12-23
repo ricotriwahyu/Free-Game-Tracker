@@ -2,7 +2,7 @@
 
 [Browse offers](https://ricotriwahyu.github.io/Free-Game-Tracker/) · [RSS](https://ricotriwahyu.github.io/Free-Game-Tracker/feed.xml) · [JSON](https://ricotriwahyu.github.io/Free-Game-Tracker/games.json) · Data by [GamerPower](https://www.gamerpower.com/)
 
-**20 full-game giveaways** · Last updated 2026-12-22 23:30 UTC
+**19 full-game giveaways** · Last updated 2026-12-23 06:29 UTC
 
 ![Free Game Tracker preview](preview.png)
 
@@ -10,7 +10,6 @@ Offers are refreshed every six hours on GitHub Actions. Dates come from GamerPow
 
 | Game | Platforms | Listed value | Ends |
 | --- | --- | --- | --- |
-| [TTPK (Stove)](https://www.gamerpower.com/ttpk-stove-giveaway) | PC | $2.99 | 2026-12-22 |
 | [Dungeon Clawler (Epic Games)](https://www.gamerpower.com/dungeon-clawler-epic-games-giveaway) | PC, Epic Games Store | $14.99 | 2026-12-23 |
 | [The Dark Meadow (Mobile)](https://www.gamerpower.com/the-dark-meadow-mobile-giveaway) | Epic Games Store, Android, iOS | $5.99 | 2026-12-24 |
 | [Bunnyhop (Epic Games)](https://www.gamerpower.com/bunnyhop-epic-games-giveaway) | PC, Epic Games Store | $4.99 | 2026-12-31 |
