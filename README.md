@@ -2,7 +2,7 @@
 
 [Browse offers](https://ricotriwahyu.github.io/Free-Game-Tracker/) · [RSS](https://ricotriwahyu.github.io/Free-Game-Tracker/feed.xml) · [JSON](https://ricotriwahyu.github.io/Free-Game-Tracker/games.json) · Data by [GamerPower](https://www.gamerpower.com/)
 
-**19 full-game giveaways** · Last updated 2026-12-24 06:40 UTC
+**19 full-game giveaways** · Last updated 2026-12-24 19:13 UTC
 
 ![Free Game Tracker preview](preview.png)
 
@@ -10,8 +10,8 @@ Offers are refreshed every six hours on GitHub Actions. Dates come from GamerPow
 
 | Game | Platforms | Listed value | Ends |
 | --- | --- | --- | --- |
-| [Fortune Seller (Epic Games)](https://store.epicgames.com/p/fortune-seller-218103) | PC, Epic Games Store | $6.99 | 2026-12-24 |
-| [The Dark Meadow (Mobile)](https://store.epicgames.com/mobile?lang=en-US) | Epic Games Store, Android, iOS | $5.99 | 2026-12-24 |
+| [Sea of Stars: Sunset Edition (Epic Games)](https://store.epicgames.com/p/sea-of-stars-sunset-edition-c9cf97) | PC, Epic Games Store | $34.99 | 2026-12-25 |
+| [Calico (Mobile)](https://store.epicgames.com/mobile?lang=en-US) | Epic Games Store, Android, iOS | $11.99 | 2026-12-31 |
 | [Bunnyhop (Epic Games)](https://store.epicgames.com/p/bunnyhop-a179fb) | PC, Epic Games Store | $4.99 | 2026-12-31 |
 | [Rulebound (itch.io)](https://garagemonke.itch.io/rulebound) | PC, Itch.io | $6.99 | 2026-12-31 |
 | [Courier of the Dead (Epic Games)](https://store.epicgames.com/p/courier-of-the-dead-a4dcd9) | PC, Epic Games Store | $6.99 | 2027-01-03 |
