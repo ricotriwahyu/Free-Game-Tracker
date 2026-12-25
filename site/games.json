@@ -1,19 +1,60 @@
 {
-  "updated": "2026-12-25 06:54 UTC",
+  "updated": "2026-12-25 18:57 UTC",
   "source": "https://www.gamerpower.com/",
   "games": [
     {
-      "title": "Sea of Stars: Sunset Edition (Epic Games)",
-      "url": "https://www.gamerpower.com/sea-of-stars-sunset-edition-epic-games-giveaway",
-      "image": "https://www.gamerpower.com/offers/1b/6b2d42b0af04d.jpg",
+      "title": "Saga of the Moon Priestess (Itch.io)",
+      "url": "https://www.gamerpower.com/saga-of-the-moon-priestess-itch-io-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/694d5a27e244c.jpg",
       "end": "2026-12-25",
+      "platforms": [
+        "PC",
+        "Itch.io",
+        "DRM-Free"
+      ],
+      "worth": "$5.99",
+      "published": "2026-12-25",
+      "storeUrl": "https://pixel-trash.itch.io/saga-of-the-moon-priestess"
+    },
+    {
+      "title": "Poubelle City (Itch.io)",
+      "url": "https://www.gamerpower.com/poubelle-city-itch-io-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6a9990ba771d1.jpg",
+      "end": "2026-12-25",
+      "platforms": [
+        "PC",
+        "Itch.io",
+        "DRM-Free"
+      ],
+      "worth": "$3.99",
+      "published": "2026-12-23",
+      "storeUrl": "https://rono-ok.itch.io/poubelle-city"
+    },
+    {
+      "title": "DEATHLOOP (Epic Games)",
+      "url": "https://www.gamerpower.com/deathloop-epic-games-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6841b32328955.jpg",
+      "end": "2026-12-26",
       "platforms": [
         "PC",
         "Epic Games Store"
       ],
-      "worth": "$34.99",
-      "published": "2026-12-24",
-      "storeUrl": "https://store.epicgames.com/p/sea-of-stars-sunset-edition-c9cf97"
+      "worth": "$59.99",
+      "published": "2026-12-25",
+      "storeUrl": "https://store.epicgames.com/en-US/p/deathloop"
+    },
+    {
+      "title": "Memoria (GOG)",
+      "url": "https://www.gamerpower.com/memoria-gog-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6b2e7f484d570.jpg",
+      "end": "2026-12-28",
+      "platforms": [
+        "PC",
+        "GOG"
+      ],
+      "worth": "$19.99",
+      "published": "2026-12-25",
+      "storeUrl": "https://www.gog.com/en/game/memoria"
     },
     {
       "title": "Calico (Mobile)",
@@ -28,6 +69,48 @@
       "worth": "$11.99",
       "published": "2026-12-24",
       "storeUrl": "https://store.epicgames.com/mobile?lang=en-US"
+    },
+    {
+      "title": "NIGHTBELL (Itch.io)",
+      "url": "https://www.gamerpower.com/nightbell-itch-io-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6a456f543d3c9.jpg",
+      "end": "2026-12-31",
+      "platforms": [
+        "PC",
+        "Itch.io",
+        "DRM-Free"
+      ],
+      "worth": "$3.99",
+      "published": "2026-12-23",
+      "storeUrl": "https://truegamesstudio.itch.io/nightbell"
+    },
+    {
+      "title": "Dire Echo (itchio)",
+      "url": "https://www.gamerpower.com/dire-echo-itchio-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6a27eafa35794.jpg",
+      "end": "2026-12-31",
+      "platforms": [
+        "PC",
+        "Itch.io",
+        "DRM-Free"
+      ],
+      "worth": "$5.99",
+      "published": "2026-12-23",
+      "storeUrl": "https://truegamesstudio.itch.io/dire-echo"
+    },
+    {
+      "title": "Madness Inside (itch.io)",
+      "url": "https://www.gamerpower.com/madness-inside-itch-io-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/67c76007697b3.jpg",
+      "end": "2026-12-31",
+      "platforms": [
+        "PC",
+        "Itch.io",
+        "DRM-Free"
+      ],
+      "worth": "$6.99",
+      "published": "2026-12-23",
+      "storeUrl": "https://zv-games.itch.io/madness-inside"
     },
     {
       "title": "Bunnyhop (Epic Games)",
@@ -56,6 +139,75 @@
       "storeUrl": "https://garagemonke.itch.io/rulebound"
     },
     {
+      "title": "Hotdog Killer (Itch.io)",
+      "url": "https://www.gamerpower.com/hotdog-killer-itch-io-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6b2e83d619786.jpg",
+      "end": "2027-01-01",
+      "platforms": [
+        "PC",
+        "Itch.io"
+      ],
+      "worth": "$3.50",
+      "published": "2026-12-25",
+      "storeUrl": "https://imranaziz.itch.io/hotdogkiller"
+    },
+    {
+      "title": "Liminal Lane (itch.io)",
+      "url": "https://www.gamerpower.com/liminal-lane-itch-io-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/69fe517a04b6a.jpg",
+      "end": "2027-01-01",
+      "platforms": [
+        "PC",
+        "Itch.io",
+        "DRM-Free"
+      ],
+      "worth": "$1.99",
+      "published": "2026-12-23",
+      "storeUrl": "https://ravenhome.itch.io/liminal-lane"
+    },
+    {
+      "title": "Liminal Space Holiday (Itch.io)",
+      "url": "https://www.gamerpower.com/liminal-space-holiday-itch-io-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6aa2ad0a69420.jpg",
+      "end": "2027-01-01",
+      "platforms": [
+        "PC",
+        "Itch.io",
+        "DRM-Free"
+      ],
+      "worth": "$3.00",
+      "published": "2026-12-23",
+      "storeUrl": "https://ravenhome.itch.io/liminal-space-holiday"
+    },
+    {
+      "title": "The Lost Painter (itchio)",
+      "url": "https://www.gamerpower.com/the-lost-painter-itchio-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/69e7686e9561b.jpg",
+      "end": "2027-01-01",
+      "platforms": [
+        "PC",
+        "Itch.io",
+        "DRM-Free"
+      ],
+      "worth": "$2.99",
+      "published": "2026-12-23",
+      "storeUrl": "https://ravenhome.itch.io/the-lost-painter"
+    },
+    {
+      "title": "Sleep Demon (Itchio)",
+      "url": "https://www.gamerpower.com/sleep-demon-itchio-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/69ca788f5d0d4.jpg",
+      "end": "2027-01-01",
+      "platforms": [
+        "PC",
+        "Itch.io",
+        "DRM-Free"
+      ],
+      "worth": "$1.99",
+      "published": "2026-07-01",
+      "storeUrl": "https://ravenhome.itch.io/sleep-demon"
+    },
+    {
       "title": "Courier of the Dead (Epic Games)",
       "url": "https://www.gamerpower.com/courier-of-the-dead-epic-games-giveaway",
       "image": "https://www.gamerpower.com/offers/1b/6b21cfbee416f.jpg",
@@ -67,6 +219,73 @@
       "worth": "$6.99",
       "published": "2026-12-15",
       "storeUrl": "https://store.epicgames.com/p/courier-of-the-dead-a4dcd9"
+    },
+    {
+      "title": "Labyrinthine Dreams (Itch.io)",
+      "url": "https://www.gamerpower.com/labyrinthine-dreams-itch-io-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6b2e85f969f1b.jpg",
+      "end": "2027-01-05",
+      "platforms": [
+        "PC",
+        "Itch.io"
+      ],
+      "worth": "$5.00",
+      "published": "2026-12-25",
+      "storeUrl": "https://artbane.itch.io/labyrinthine-dreams"
+    },
+    {
+      "title": "What Happened to Squad 7 (Itch.io)",
+      "url": "https://www.gamerpower.com/what-happened-to-squad-7-itch-io-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6b2e829d24553.jpg",
+      "end": "2027-01-05",
+      "platforms": [
+        "PC",
+        "Itch.io"
+      ],
+      "worth": "$1.99",
+      "published": "2026-12-25",
+      "storeUrl": "https://bluescarfgames.itch.io/what-happened-to-squad-7"
+    },
+    {
+      "title": "Easy as Pi (Itch.io)",
+      "url": "https://www.gamerpower.com/easy-as-pi-itch-io-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6b2e80da49f74.jpg",
+      "end": "2027-01-05",
+      "platforms": [
+        "PC",
+        "Itch.io"
+      ],
+      "worth": "$3.14",
+      "published": "2026-12-23",
+      "storeUrl": "https://snugpig.itch.io/easy-as-pi"
+    },
+    {
+      "title": "Assassin at Crimson Keep (itch.io)",
+      "url": "https://www.gamerpower.com/assassin-at-crimson-keep",
+      "image": "https://www.gamerpower.com/offers/1b/62e41a3c35b09.jpg",
+      "end": "2027-01-05",
+      "platforms": [
+        "PC",
+        "Itch.io",
+        "DRM-Free"
+      ],
+      "worth": "$4.99",
+      "published": "2026-12-23",
+      "storeUrl": "https://shadowglass.itch.io/assassin-at-crimson-keep"
+    },
+    {
+      "title": "Maze Burrow (itch.io)",
+      "url": "https://www.gamerpower.com/maze-burrow-itch-io-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/69299d3b3bc10.jpg",
+      "end": "2027-01-05",
+      "platforms": [
+        "PC",
+        "Itch.io",
+        "DRM-Free"
+      ],
+      "worth": "$2.99",
+      "published": "2026-12-23",
+      "storeUrl": "https://kimimaru.itch.io/maze-burrow"
     },
     {
       "title": "Will Glow the Wisp (itchio)",
@@ -107,6 +326,19 @@
       "worth": "$4.99",
       "published": "2026-12-09",
       "storeUrl": "https://store.epicgames.com/p/wondering-heart-411758"
+    },
+    {
+      "title": "Exit Limbo: Opening (IndieGala)",
+      "url": "https://www.gamerpower.com/exit-limbo-opening-pc",
+      "image": "https://www.gamerpower.com/offers/1b/6079878af2b57.jpg",
+      "end": null,
+      "platforms": [
+        "PC",
+        "DRM-Free"
+      ],
+      "worth": "$6.99",
+      "published": "2026-12-25",
+      "storeUrl": "https://freebies.indiegala.com/exit-limbo-opening?ref=gamerpower"
     },
     {
       "title": "Mysterious House (IndieGala)",
@@ -185,19 +417,6 @@
       "worth": "$29.99",
       "published": "2026-09-02",
       "storeUrl": "https://freebies.indiegala.com/battle-ram?ref=gamerpower&tap_s=1069275-d1b8f4"
-    },
-    {
-      "title": "Leaper (IndieGala)",
-      "url": "https://www.gamerpower.com/leaper-pc-giveaway",
-      "image": "https://www.gamerpower.com/offers/1b/68e6513c31514.jpg",
-      "end": null,
-      "platforms": [
-        "PC",
-        "DRM-Free"
-      ],
-      "worth": "$4.99",
-      "published": "2026-08-26",
-      "storeUrl": "https://freebies.indiegala.com/leaper"
     },
     {
       "title": "Dwarven Realms (Steam)",
