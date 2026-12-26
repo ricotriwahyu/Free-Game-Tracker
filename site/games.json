@@ -1,35 +1,7 @@
 {
-  "updated": "2026-12-25 18:57 UTC",
+  "updated": "2026-12-26 06:34 UTC",
   "source": "https://www.gamerpower.com/",
   "games": [
-    {
-      "title": "Saga of the Moon Priestess (Itch.io)",
-      "url": "https://www.gamerpower.com/saga-of-the-moon-priestess-itch-io-giveaway",
-      "image": "https://www.gamerpower.com/offers/1b/694d5a27e244c.jpg",
-      "end": "2026-12-25",
-      "platforms": [
-        "PC",
-        "Itch.io",
-        "DRM-Free"
-      ],
-      "worth": "$5.99",
-      "published": "2026-12-25",
-      "storeUrl": "https://pixel-trash.itch.io/saga-of-the-moon-priestess"
-    },
-    {
-      "title": "Poubelle City (Itch.io)",
-      "url": "https://www.gamerpower.com/poubelle-city-itch-io-giveaway",
-      "image": "https://www.gamerpower.com/offers/1b/6a9990ba771d1.jpg",
-      "end": "2026-12-25",
-      "platforms": [
-        "PC",
-        "Itch.io",
-        "DRM-Free"
-      ],
-      "worth": "$3.99",
-      "published": "2026-12-23",
-      "storeUrl": "https://rono-ok.itch.io/poubelle-city"
-    },
     {
       "title": "DEATHLOOP (Epic Games)",
       "url": "https://www.gamerpower.com/deathloop-epic-games-giveaway",
@@ -55,6 +27,19 @@
       "worth": "$19.99",
       "published": "2026-12-25",
       "storeUrl": "https://www.gog.com/en/game/memoria"
+    },
+    {
+      "title": "The Seven Enchantments (Epic Games)",
+      "url": "https://www.gamerpower.com/the-seven-enchantments-epic-games-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6b2ee6f83ade8.jpg",
+      "end": "2026-12-29",
+      "platforms": [
+        "PC",
+        "Epic Games Store"
+      ],
+      "worth": "$9.99",
+      "published": "2026-12-25",
+      "storeUrl": "https://store.epicgames.com/p/the-seven-enchantments-374db8"
     },
     {
       "title": "Calico (Mobile)",
@@ -206,6 +191,19 @@
       "worth": "$1.99",
       "published": "2026-07-01",
       "storeUrl": "https://ravenhome.itch.io/sleep-demon"
+    },
+    {
+      "title": "Together After Dark (Epic Games)",
+      "url": "https://www.gamerpower.com/together-after-dark-epic-games-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/69cafab460c8e.jpg",
+      "end": "2027-01-02",
+      "platforms": [
+        "PC",
+        "Epic Games Store"
+      ],
+      "worth": "$2.99",
+      "published": "2026-12-25",
+      "storeUrl": "https://store.epicgames.com/en-US/p/together-after-dark-fa0ce0"
     },
     {
       "title": "Courier of the Dead (Epic Games)",
