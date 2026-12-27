@@ -2,7 +2,7 @@
 
 [Browse offers](https://ricotriwahyu.github.io/Free-Game-Tracker/) · [RSS](https://ricotriwahyu.github.io/Free-Game-Tracker/feed.xml) · [JSON](https://ricotriwahyu.github.io/Free-Game-Tracker/games.json) · Data by [GamerPower](https://www.gamerpower.com/)
 
-**35 full-game giveaways** · Last updated 2026-12-27 13:55 UTC
+**35 full-game giveaways** · Last updated 2026-12-27 22:37 UTC
 
 ![Free Game Tracker preview](preview.png)
 
@@ -10,7 +10,7 @@ Offers are refreshed every six hours on GitHub Actions. Dates come from GamerPow
 
 | Game | Platforms | Listed value | Ends |
 | --- | --- | --- | --- |
-| [UNBEATABLE (Epic Games)](https://store.epicgames.com/p/unbeatable-e0ea49) | PC, Epic Games Store | $27.99 | 2026-12-27 |
+| [Monument Valley 3 (Epic Games)](https://store.epicgames.com/p/monument-valley-3-e8f642) | PC, Epic Games Store | $14.99 | 2026-12-28 |
 | [Memoria (GOG)](https://www.gog.com/en/game/memoria) | PC, GOG | $19.99 | 2026-12-28 |
 | [The Seven Enchantments (Epic Games)](https://store.epicgames.com/p/the-seven-enchantments-374db8) | PC, Epic Games Store | $9.99 | 2026-12-29 |
 | [Calico (Mobile)](https://store.epicgames.com/mobile?lang=en-US) | Epic Games Store, Android, iOS | $11.99 | 2026-12-31 |
