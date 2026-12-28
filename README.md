@@ -2,7 +2,7 @@
 
 [Browse offers](https://ricotriwahyu.github.io/Free-Game-Tracker/) · [RSS](https://ricotriwahyu.github.io/Free-Game-Tracker/feed.xml) · [JSON](https://ricotriwahyu.github.io/Free-Game-Tracker/games.json) · Data by [GamerPower](https://www.gamerpower.com/)
 
-**35 full-game giveaways** · Last updated 2026-12-27 22:37 UTC
+**36 full-game giveaways** · Last updated 2026-12-28 07:20 UTC
 
 ![Free Game Tracker preview](preview.png)
 
@@ -34,6 +34,7 @@ Offers are refreshed every six hours on GitHub Actions. Dates come from GamerPow
 | [Will Glow the Wisp (itchio)](https://parttimeindie.itch.io/will-glow-the-wisp) | PC, Itch.io, DRM-Free | $2.99 | 2027-01-05 |
 | [PInlody Midnight Gold (Epic Games)](https://store.epicgames.com/p/pinlody-midnight-gold-0befd9) | PC, Epic Games Store | $4.99 | 2027-01-09 |
 | [Wondering Heart (Epic Games)](https://store.epicgames.com/p/wondering-heart-411758) | PC, Epic Games Store | $4.99 | 2027-01-09 |
+| [Two Skateboards Driving Simulator (Epic Games)](https://store.epicgames.com/p/two-skateboards-driving-simulator-c0ea1f) | PC, Epic Games Store | $1.79 | 2027-01-10 |
 | [Exit Limbo: Opening (IndieGala)](https://freebies.indiegala.com/exit-limbo-opening?ref=gamerpower) | PC, DRM-Free | $6.99 | Unknown |
 | [Mysterious House (IndieGala)](https://freebies.indiegala.com/mysterious-house) | PC, DRM-Free | $0.99 | Unknown |
 | [My Darkest Witch (IndieGala)](https://freebies.indiegala.com/my-darkest-witch) | PC, DRM-Free | $4.99 | Unknown |

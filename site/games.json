@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27 22:37 UTC",
+  "updated": "2026-12-28 07:20 UTC",
   "source": "https://www.gamerpower.com/",
   "games": [
     {
@@ -324,6 +324,19 @@
       "worth": "$4.99",
       "published": "2026-12-09",
       "storeUrl": "https://store.epicgames.com/p/wondering-heart-411758"
+    },
+    {
+      "title": "Two Skateboards Driving Simulator (Epic Games)",
+      "url": "https://www.gamerpower.com/two-skateboards-driving-simulator-epic-games-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6b319c067c7f1.jpg",
+      "end": "2027-01-10",
+      "platforms": [
+        "PC",
+        "Epic Games Store"
+      ],
+      "worth": "$1.79",
+      "published": "2026-12-27",
+      "storeUrl": "https://store.epicgames.com/p/two-skateboards-driving-simulator-c0ea1f"
     },
     {
       "title": "Exit Limbo: Opening (IndieGala)",
