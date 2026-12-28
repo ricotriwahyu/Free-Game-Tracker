@@ -1,32 +1,19 @@
 {
-  "updated": "2026-12-28 07:20 UTC",
+  "updated": "2026-12-28 22:56 UTC",
   "source": "https://www.gamerpower.com/",
   "games": [
     {
-      "title": "Monument Valley 3 (Epic Games)",
-      "url": "https://www.gamerpower.com/monument-valley-3-epic-games-giveaway",
-      "image": "https://www.gamerpower.com/offers/1b/6b313689dea99.jpg",
-      "end": "2026-12-28",
+      "title": "Alien: Isolation (Epic Games)",
+      "url": "https://www.gamerpower.com/free-alien-isolation-epic-store",
+      "image": "https://www.gamerpower.com/offers/1b/6b32885ca554c.jpg",
+      "end": "2026-12-29",
       "platforms": [
         "PC",
         "Epic Games Store"
       ],
-      "worth": "$14.99",
-      "published": "2026-12-27",
-      "storeUrl": "https://store.epicgames.com/p/monument-valley-3-e8f642"
-    },
-    {
-      "title": "Memoria (GOG)",
-      "url": "https://www.gamerpower.com/memoria-gog-giveaway",
-      "image": "https://www.gamerpower.com/offers/1b/6b2e7f484d570.jpg",
-      "end": "2026-12-28",
-      "platforms": [
-        "PC",
-        "GOG"
-      ],
-      "worth": "$19.99",
-      "published": "2026-12-25",
-      "storeUrl": "https://www.gog.com/en/game/memoria"
+      "worth": "$39.99",
+      "published": "2026-12-28",
+      "storeUrl": "https://store.epicgames.com/p/alien-isolation"
     },
     {
       "title": "The Seven Enchantments (Epic Games)",
