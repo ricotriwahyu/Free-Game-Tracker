@@ -1,20 +1,7 @@
 {
-  "updated": "2026-12-29 07:38 UTC",
+  "updated": "2026-12-29 20:25 UTC",
   "source": "https://www.gamerpower.com/",
   "games": [
-    {
-      "title": "Alien: Isolation (Epic Games)",
-      "url": "https://www.gamerpower.com/free-alien-isolation-epic-store",
-      "image": "https://www.gamerpower.com/offers/1b/6b32885ca554c.jpg",
-      "end": "2026-12-29",
-      "platforms": [
-        "PC",
-        "Epic Games Store"
-      ],
-      "worth": "$39.99",
-      "published": "2026-12-28",
-      "storeUrl": "https://store.epicgames.com/p/alien-isolation"
-    },
     {
       "title": "The Seven Enchantments (Epic Games)",
       "url": "https://www.gamerpower.com/the-seven-enchantments-epic-games-giveaway",
@@ -27,6 +14,19 @@
       "worth": "$9.99",
       "published": "2026-12-25",
       "storeUrl": "https://store.epicgames.com/p/the-seven-enchantments-374db8"
+    },
+    {
+      "title": "The Survivalists (Epic Games)",
+      "url": "https://www.gamerpower.com/the-survivalists-epic-games-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6b33da71e62f7.jpg",
+      "end": "2026-12-30",
+      "platforms": [
+        "PC",
+        "Epic Games Store"
+      ],
+      "worth": "$24.99",
+      "published": "2026-12-29",
+      "storeUrl": "https://store.epicgames.com/p/the-survivalists-a43bfc"
     },
     {
       "title": "Calico (Mobile)",
