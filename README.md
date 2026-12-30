@@ -2,7 +2,7 @@
 
 [Browse offers](https://ricotriwahyu.github.io/Free-Game-Tracker/) · [RSS](https://ricotriwahyu.github.io/Free-Game-Tracker/feed.xml) · [JSON](https://ricotriwahyu.github.io/Free-Game-Tracker/games.json) · Data by [GamerPower](https://www.gamerpower.com/)
 
-**35 full-game giveaways** · Last updated 2026-12-29 20:25 UTC
+**34 full-game giveaways** · Last updated 2026-12-30 07:11 UTC
 
 ![Free Game Tracker preview](preview.png)
 
@@ -10,7 +10,6 @@ Offers are refreshed every six hours on GitHub Actions. Dates come from GamerPow
 
 | Game | Platforms | Listed value | Ends |
 | --- | --- | --- | --- |
-| [The Seven Enchantments (Epic Games)](https://store.epicgames.com/p/the-seven-enchantments-374db8) | PC, Epic Games Store | $9.99 | 2026-12-29 |
 | [The Survivalists (Epic Games)](https://store.epicgames.com/p/the-survivalists-a43bfc) | PC, Epic Games Store | $24.99 | 2026-12-30 |
 | [Calico (Mobile)](https://store.epicgames.com/mobile?lang=en-US) | Epic Games Store, Android, iOS | $11.99 | 2026-12-31 |
 | [NIGHTBELL (Itch.io)](https://truegamesstudio.itch.io/nightbell) | PC, Itch.io, DRM-Free | $3.99 | 2026-12-31 |
