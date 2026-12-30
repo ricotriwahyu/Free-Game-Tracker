@@ -2,7 +2,7 @@
 
 [Browse offers](https://ricotriwahyu.github.io/Free-Game-Tracker/) · [RSS](https://ricotriwahyu.github.io/Free-Game-Tracker/feed.xml) · [JSON](https://ricotriwahyu.github.io/Free-Game-Tracker/games.json) · Data by [GamerPower](https://www.gamerpower.com/)
 
-**34 full-game giveaways** · Last updated 2026-12-30 07:11 UTC
+**35 full-game giveaways** · Last updated 2026-12-30 19:52 UTC
 
 ![Free Game Tracker preview](preview.png)
 
@@ -10,7 +10,7 @@ Offers are refreshed every six hours on GitHub Actions. Dates come from GamerPow
 
 | Game | Platforms | Listed value | Ends |
 | --- | --- | --- | --- |
-| [The Survivalists (Epic Games)](https://store.epicgames.com/p/the-survivalists-a43bfc) | PC, Epic Games Store | $24.99 | 2026-12-30 |
+| [Another Crab&#x27;s Treasure (Epic Games)](https://store.epicgames.com/p/another-crabs-treasure-643c46) | PC, Epic Games Store | $29.99 | 2026-12-31 |
 | [Calico (Mobile)](https://store.epicgames.com/mobile?lang=en-US) | Epic Games Store, Android, iOS | $11.99 | 2026-12-31 |
 | [NIGHTBELL (Itch.io)](https://truegamesstudio.itch.io/nightbell) | PC, Itch.io, DRM-Free | $3.99 | 2026-12-31 |
 | [Dire Echo (itchio)](https://truegamesstudio.itch.io/dire-echo) | PC, Itch.io, DRM-Free | $5.99 | 2026-12-31 |
@@ -22,6 +22,7 @@ Offers are refreshed every six hours on GitHub Actions. Dates come from GamerPow
 | [Liminal Space Holiday (Itch.io)](https://ravenhome.itch.io/liminal-space-holiday) | PC, Itch.io, DRM-Free | $3.00 | 2027-01-01 |
 | [The Lost Painter (itchio)](https://ravenhome.itch.io/the-lost-painter) | PC, Itch.io, DRM-Free | $2.99 | 2027-01-01 |
 | [Sleep Demon (Itchio)](https://ravenhome.itch.io/sleep-demon) | PC, Itch.io, DRM-Free | $1.99 | 2027-01-01 |
+| [Anna&#x27;s Quest (GOG)](https://www.gog.com/en/game/annas_quest) | PC, GOG | $19.99 | 2027-01-02 |
 | [Together After Dark (Epic Games)](https://store.epicgames.com/en-US/p/together-after-dark-fa0ce0) | PC, Epic Games Store | $2.99 | 2027-01-02 |
 | [Courier of the Dead (Epic Games)](https://store.epicgames.com/p/courier-of-the-dead-a4dcd9) | PC, Epic Games Store | $6.99 | 2027-01-03 |
 | [Labyrinthine Dreams (Itch.io)](https://artbane.itch.io/labyrinthine-dreams) | PC, Itch.io | $5.00 | 2027-01-05 |

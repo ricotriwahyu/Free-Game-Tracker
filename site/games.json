@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-30 07:11 UTC",
+  "updated": "2026-12-30 19:52 UTC",
   "source": "https://www.gamerpower.com/",
   "games": [
     {
-      "title": "The Survivalists (Epic Games)",
-      "url": "https://www.gamerpower.com/the-survivalists-epic-games-giveaway",
-      "image": "https://www.gamerpower.com/offers/1b/6b33da71e62f7.jpg",
-      "end": "2026-12-30",
+      "title": "Another Crab's Treasure (Epic Games)",
+      "url": "https://www.gamerpower.com/another-crabs-treasure-epic-games-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6b352b122c532.jpg",
+      "end": "2026-12-31",
       "platforms": [
         "PC",
         "Epic Games Store"
       ],
-      "worth": "$24.99",
-      "published": "2026-12-29",
-      "storeUrl": "https://store.epicgames.com/p/the-survivalists-a43bfc"
+      "worth": "$29.99",
+      "published": "2026-12-30",
+      "storeUrl": "https://store.epicgames.com/p/another-crabs-treasure-643c46"
     },
     {
       "title": "Calico (Mobile)",
@@ -165,6 +165,19 @@
       "worth": "$1.99",
       "published": "2026-07-01",
       "storeUrl": "https://ravenhome.itch.io/sleep-demon"
+    },
+    {
+      "title": "Anna's Quest (GOG)",
+      "url": "https://www.gamerpower.com/annas-quest-gog-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6b3510a9390fa.jpg",
+      "end": "2027-01-02",
+      "platforms": [
+        "PC",
+        "GOG"
+      ],
+      "worth": "$19.99",
+      "published": "2026-12-30",
+      "storeUrl": "https://www.gog.com/en/game/annas_quest"
     },
     {
       "title": "Together After Dark (Epic Games)",
