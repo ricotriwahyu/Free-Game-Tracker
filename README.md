@@ -2,7 +2,7 @@
 
 [Browse offers](https://ricotriwahyu.github.io/Free-Game-Tracker/) · [RSS](https://ricotriwahyu.github.io/Free-Game-Tracker/feed.xml) · [JSON](https://ricotriwahyu.github.io/Free-Game-Tracker/games.json) · Data by [GamerPower](https://www.gamerpower.com/)
 
-**34 full-game giveaways** · Last updated 2026-12-31 07:15 UTC
+**34 full-game giveaways** · Last updated 2026-12-31 20:10 UTC
 
 ![Free Game Tracker preview](preview.png)
 
@@ -10,8 +10,6 @@ Offers are refreshed every six hours on GitHub Actions. Dates come from GamerPow
 
 | Game | Platforms | Listed value | Ends |
 | --- | --- | --- | --- |
-| [Another Crab&#x27;s Treasure (Epic Games)](https://store.epicgames.com/p/another-crabs-treasure-643c46) | PC, Epic Games Store | $29.99 | 2026-12-31 |
-| [Calico (Mobile)](https://store.epicgames.com/mobile?lang=en-US) | Epic Games Store, Android, iOS | $11.99 | 2026-12-31 |
 | [NIGHTBELL (Itch.io)](https://truegamesstudio.itch.io/nightbell) | PC, Itch.io, DRM-Free | $3.99 | 2026-12-31 |
 | [Dire Echo (itchio)](https://truegamesstudio.itch.io/dire-echo) | PC, Itch.io, DRM-Free | $5.99 | 2026-12-31 |
 | [Madness Inside (itch.io)](https://zv-games.itch.io/madness-inside) | PC, Itch.io, DRM-Free | $6.99 | 2026-12-31 |
@@ -31,6 +29,8 @@ Offers are refreshed every six hours on GitHub Actions. Dates come from GamerPow
 | [Assassin at Crimson Keep (itch.io)](https://shadowglass.itch.io/assassin-at-crimson-keep) | PC, Itch.io, DRM-Free | $4.99 | 2027-01-05 |
 | [Maze Burrow (itch.io)](https://kimimaru.itch.io/maze-burrow) | PC, Itch.io, DRM-Free | $2.99 | 2027-01-05 |
 | [Will Glow the Wisp (itchio)](https://parttimeindie.itch.io/will-glow-the-wisp) | PC, Itch.io, DRM-Free | $2.99 | 2027-01-05 |
+| [Mark of the Deep (Mobile)](https://store.epicgames.com/mobile?lang=en-US) | Epic Games Store, iOS, Android | $19.99 | 2027-01-07 |
+| [PAYDAY 3 (Epic Games)](https://store.epicgames.com/p/payday-3) | PC, Epic Games Store | $29.99 | 2027-01-07 |
 | [PInlody Midnight Gold (Epic Games)](https://store.epicgames.com/p/pinlody-midnight-gold-0befd9) | PC, Epic Games Store | $4.99 | 2027-01-09 |
 | [Wondering Heart (Epic Games)](https://store.epicgames.com/p/wondering-heart-411758) | PC, Epic Games Store | $4.99 | 2027-01-09 |
 | [Two Skateboards Driving Simulator (Epic Games)](https://store.epicgames.com/p/two-skateboards-driving-simulator-c0ea1f) | PC, Epic Games Store | $1.79 | 2027-01-10 |
