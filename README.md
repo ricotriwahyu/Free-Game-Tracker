@@ -2,7 +2,7 @@
 
 [Browse offers](https://ricotriwahyu.github.io/Free-Game-Tracker/) · [RSS](https://ricotriwahyu.github.io/Free-Game-Tracker/feed.xml) · [JSON](https://ricotriwahyu.github.io/Free-Game-Tracker/games.json) · Data by [GamerPower](https://www.gamerpower.com/)
 
-**35 full-game giveaways** · Last updated 2026-12-30 19:52 UTC
+**34 full-game giveaways** · Last updated 2026-12-31 07:15 UTC
 
 ![Free Game Tracker preview](preview.png)
 
@@ -41,7 +41,6 @@ Offers are refreshed every six hours on GitHub Actions. Dates come from GamerPow
 | [Last Room (IndieGala)](https://freebies.indiegala.com/last-room) | PC, DRM-Free | $29.99 | Unknown |
 | [Best Plumber (IndieGala)](https://freebies.indiegala.com/best-plumber) | PC, DRM-Free | $29.99 | Unknown |
 | [Battle Ram (IndieGala)](https://freebies.indiegala.com/battle-ram?ref=gamerpower&tap_s=1069275-d1b8f4) | PC, DRM-Free | $29.99 | Unknown |
-| [Dwarven Realms (Steam)](https://na.alienwarearena.com/ucf/show/2175676/boards/contest-and-giveaways-global/Giveaway/dwarven-realms-steam-game-key-giveaway) | PC, Steam | $9.99 | Unknown |
 | [GigaBash (Stove)](https://store.onstove.com/en/games/3515) | PC | $24.99 | Unknown |
 | [Sharknado VR (Rift)](https://www.meta.com/en-gb/experiences/pcvr/sharknado-vr/2065958466801059/) | VR | $1.99 | Unknown |
 | [Dual Chroma: Academy Carols (itch.io)](https://galengames.itch.io/academy-carols) | PC, Itch.io, DRM-Free | $2.00 | Unknown |
