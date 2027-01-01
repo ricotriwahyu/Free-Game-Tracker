@@ -2,7 +2,7 @@
 
 [Browse offers](https://ricotriwahyu.github.io/Free-Game-Tracker/) · [RSS](https://ricotriwahyu.github.io/Free-Game-Tracker/feed.xml) · [JSON](https://ricotriwahyu.github.io/Free-Game-Tracker/games.json) · Data by [GamerPower](https://www.gamerpower.com/)
 
-**30 full-game giveaways** · Last updated 2027-01-01 07:34 UTC
+**30 full-game giveaways** · Last updated 2027-01-01 20:26 UTC
 
 ![Free Game Tracker preview](preview.png)
 
