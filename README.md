@@ -2,7 +2,7 @@
 
 [Browse offers](https://ricotriwahyu.github.io/Free-Game-Tracker/) · [RSS](https://ricotriwahyu.github.io/Free-Game-Tracker/feed.xml) · [JSON](https://ricotriwahyu.github.io/Free-Game-Tracker/games.json) · Data by [GamerPower](https://www.gamerpower.com/)
 
-**34 full-game giveaways** · Last updated 2026-12-31 20:10 UTC
+**30 full-game giveaways** · Last updated 2027-01-01 07:34 UTC
 
 ![Free Game Tracker preview](preview.png)
 
@@ -10,11 +10,6 @@ Offers are refreshed every six hours on GitHub Actions. Dates come from GamerPow
 
 | Game | Platforms | Listed value | Ends |
 | --- | --- | --- | --- |
-| [NIGHTBELL (Itch.io)](https://truegamesstudio.itch.io/nightbell) | PC, Itch.io, DRM-Free | $3.99 | 2026-12-31 |
-| [Dire Echo (itchio)](https://truegamesstudio.itch.io/dire-echo) | PC, Itch.io, DRM-Free | $5.99 | 2026-12-31 |
-| [Madness Inside (itch.io)](https://zv-games.itch.io/madness-inside) | PC, Itch.io, DRM-Free | $6.99 | 2026-12-31 |
-| [Bunnyhop (Epic Games)](https://store.epicgames.com/p/bunnyhop-a179fb) | PC, Epic Games Store | $4.99 | 2026-12-31 |
-| [Rulebound (itch.io)](https://garagemonke.itch.io/rulebound) | PC, Itch.io | $6.99 | 2026-12-31 |
 | [Hotdog Killer (Itch.io)](https://imranaziz.itch.io/hotdogkiller) | PC, Itch.io | $3.50 | 2027-01-01 |
 | [Liminal Lane (itch.io)](https://ravenhome.itch.io/liminal-lane) | PC, Itch.io, DRM-Free | $1.99 | 2027-01-01 |
 | [Liminal Space Holiday (Itch.io)](https://ravenhome.itch.io/liminal-space-holiday) | PC, Itch.io, DRM-Free | $3.00 | 2027-01-01 |
@@ -34,6 +29,7 @@ Offers are refreshed every six hours on GitHub Actions. Dates come from GamerPow
 | [PInlody Midnight Gold (Epic Games)](https://store.epicgames.com/p/pinlody-midnight-gold-0befd9) | PC, Epic Games Store | $4.99 | 2027-01-09 |
 | [Wondering Heart (Epic Games)](https://store.epicgames.com/p/wondering-heart-411758) | PC, Epic Games Store | $4.99 | 2027-01-09 |
 | [Two Skateboards Driving Simulator (Epic Games)](https://store.epicgames.com/p/two-skateboards-driving-simulator-c0ea1f) | PC, Epic Games Store | $1.79 | 2027-01-10 |
+| [Madness Inside (itch.io)](https://zv-games.itch.io/madness-inside) | PC, Itch.io, DRM-Free | $6.99 | 2027-12-31 |
 | [Exit Limbo: Opening (IndieGala)](https://freebies.indiegala.com/exit-limbo-opening?ref=gamerpower) | PC, DRM-Free | $6.99 | Unknown |
 | [Mysterious House (IndieGala)](https://freebies.indiegala.com/mysterious-house) | PC, DRM-Free | $0.99 | Unknown |
 | [My Darkest Witch (IndieGala)](https://freebies.indiegala.com/my-darkest-witch) | PC, DRM-Free | $4.99 | Unknown |
