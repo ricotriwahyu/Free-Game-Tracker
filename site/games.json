@@ -1,76 +1,7 @@
 {
-  "updated": "2027-01-01 20:26 UTC",
+  "updated": "2027-01-02 07:01 UTC",
   "source": "https://www.gamerpower.com/",
   "games": [
-    {
-      "title": "Hotdog Killer (Itch.io)",
-      "url": "https://www.gamerpower.com/hotdog-killer-itch-io-giveaway",
-      "image": "https://www.gamerpower.com/offers/1b/6b2e83d619786.jpg",
-      "end": "2027-01-01",
-      "platforms": [
-        "PC",
-        "Itch.io"
-      ],
-      "worth": "$3.50",
-      "published": "2026-12-25",
-      "storeUrl": "https://imranaziz.itch.io/hotdogkiller"
-    },
-    {
-      "title": "Liminal Lane (itch.io)",
-      "url": "https://www.gamerpower.com/liminal-lane-itch-io-giveaway",
-      "image": "https://www.gamerpower.com/offers/1b/69fe517a04b6a.jpg",
-      "end": "2027-01-01",
-      "platforms": [
-        "PC",
-        "Itch.io",
-        "DRM-Free"
-      ],
-      "worth": "$1.99",
-      "published": "2026-12-23",
-      "storeUrl": "https://ravenhome.itch.io/liminal-lane"
-    },
-    {
-      "title": "Liminal Space Holiday (Itch.io)",
-      "url": "https://www.gamerpower.com/liminal-space-holiday-itch-io-giveaway",
-      "image": "https://www.gamerpower.com/offers/1b/6aa2ad0a69420.jpg",
-      "end": "2027-01-01",
-      "platforms": [
-        "PC",
-        "Itch.io",
-        "DRM-Free"
-      ],
-      "worth": "$3.00",
-      "published": "2026-12-23",
-      "storeUrl": "https://ravenhome.itch.io/liminal-space-holiday"
-    },
-    {
-      "title": "The Lost Painter (itchio)",
-      "url": "https://www.gamerpower.com/the-lost-painter-itchio-giveaway",
-      "image": "https://www.gamerpower.com/offers/1b/69e7686e9561b.jpg",
-      "end": "2027-01-01",
-      "platforms": [
-        "PC",
-        "Itch.io",
-        "DRM-Free"
-      ],
-      "worth": "$2.99",
-      "published": "2026-12-23",
-      "storeUrl": "https://ravenhome.itch.io/the-lost-painter"
-    },
-    {
-      "title": "Sleep Demon (Itchio)",
-      "url": "https://www.gamerpower.com/sleep-demon-itchio-giveaway",
-      "image": "https://www.gamerpower.com/offers/1b/69ca788f5d0d4.jpg",
-      "end": "2027-01-01",
-      "platforms": [
-        "PC",
-        "Itch.io",
-        "DRM-Free"
-      ],
-      "worth": "$1.99",
-      "published": "2026-07-01",
-      "storeUrl": "https://ravenhome.itch.io/sleep-demon"
-    },
     {
       "title": "Anna's Quest (GOG)",
       "url": "https://www.gamerpower.com/annas-quest-gog-giveaway",

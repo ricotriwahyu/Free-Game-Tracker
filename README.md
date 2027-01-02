@@ -2,7 +2,7 @@
 
 [Browse offers](https://ricotriwahyu.github.io/Free-Game-Tracker/) · [RSS](https://ricotriwahyu.github.io/Free-Game-Tracker/feed.xml) · [JSON](https://ricotriwahyu.github.io/Free-Game-Tracker/games.json) · Data by [GamerPower](https://www.gamerpower.com/)
 
-**30 full-game giveaways** · Last updated 2027-01-01 20:26 UTC
+**25 full-game giveaways** · Last updated 2027-01-02 07:01 UTC
 
 ![Free Game Tracker preview](preview.png)
 
@@ -10,11 +10,6 @@ Offers are refreshed every six hours on GitHub Actions. Dates come from GamerPow
 
 | Game | Platforms | Listed value | Ends |
 | --- | --- | --- | --- |
-| [Hotdog Killer (Itch.io)](https://imranaziz.itch.io/hotdogkiller) | PC, Itch.io | $3.50 | 2027-01-01 |
-| [Liminal Lane (itch.io)](https://ravenhome.itch.io/liminal-lane) | PC, Itch.io, DRM-Free | $1.99 | 2027-01-01 |
-| [Liminal Space Holiday (Itch.io)](https://ravenhome.itch.io/liminal-space-holiday) | PC, Itch.io, DRM-Free | $3.00 | 2027-01-01 |
-| [The Lost Painter (itchio)](https://ravenhome.itch.io/the-lost-painter) | PC, Itch.io, DRM-Free | $2.99 | 2027-01-01 |
-| [Sleep Demon (Itchio)](https://ravenhome.itch.io/sleep-demon) | PC, Itch.io, DRM-Free | $1.99 | 2027-01-01 |
 | [Anna&#x27;s Quest (GOG)](https://www.gog.com/en/game/annas_quest) | PC, GOG | $19.99 | 2027-01-02 |
 | [Together After Dark (Epic Games)](https://store.epicgames.com/en-US/p/together-after-dark-fa0ce0) | PC, Epic Games Store | $2.99 | 2027-01-02 |
 | [Courier of the Dead (Epic Games)](https://store.epicgames.com/p/courier-of-the-dead-a4dcd9) | PC, Epic Games Store | $6.99 | 2027-01-03 |
